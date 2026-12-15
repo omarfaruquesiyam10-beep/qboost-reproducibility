@@ -1,0 +1,17 @@
+\begin{table*}[!t]
+\centering
+\caption{D-Wave hybrid solvers on MITS, earlier nine-feature input set (Table~S1; outer-fold seed 123), 30 submissions per formulation per fold. Used only for between-solver comparison on a fixed QUBO. SCIP: hard constraint, $30{\times}120$\,s. Share $=(J_{\mathrm{SCIP}}-J_{\mathrm{plain}})/(J_{\mathrm{CQM}}-J_{\mathrm{plain}})$.}
+\label{tab:mits_dwave}
+\begin{tabular}{lcccccccc}
+\hline
+Fold & $J$ plain & $J$ CQM & $J$ SCIP & Share & Acc. plain & Acc. CQM & SD plain & SD CQM \\
+\hline
+F0 & 0.161 & 0.393 & 0.327 & 72\% & 60.13 & 60.00 & 1.71 & 1.01 \\
+F1 & 0.146 & 0.422 & 0.303 & 57\% & 63.17 & 62.33 & 1.12 & 0.85 \\
+F2 & 0.155 & 0.647 & 0.580 & 86\% & 63.75 & 63.23 & 1.76 & 1.20 \\
+F3 & 0.175 & 0.616 & 0.358 & 42\% & 60.78 & 61.65 & 1.31 & 1.22 \\
+F4 & 0.162 & 0.478 & 0.378 & 68\% & 63.99 & 63.56 & 1.49 & 1.00 \\
+Mean & 0.160 & 0.511 & 0.389 & 65\% & 62.36 & 62.15 & 1.48 & 1.06 \\
+\hline
+\end{tabular}
+\end{table*}

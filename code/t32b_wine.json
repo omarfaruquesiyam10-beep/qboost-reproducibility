@@ -1,0 +1,121 @@
+{
+ "rule": "rint_clip",
+ "folder": "/home/siyam/mits_qboost_20260724/qubo_wine_t11",
+ "folds": [
+  {
+   "fold": 0,
+   "opt_energy": -32.0585946478975,
+   "greedy_energy": -32.04931554102724,
+   "greedy_acc": 60.9375,
+   "opt_acc": 60.3125,
+   "opt_eq_greedy": false,
+   "overlap_greedy": 4,
+   "pool_0.0001": {
+    "n": 1,
+    "acc_min": 60.3125,
+    "acc_median": 60.3125,
+    "acc_max": 60.3125,
+    "acc_sd": 0.0
+   },
+   "pool_0.001": {
+    "n": 52,
+    "acc_min": 57.8125,
+    "acc_median": 60.62499999999999,
+    "acc_max": 63.125,
+    "acc_sd": 1.016209477661317
+   }
+  },
+  {
+   "fold": 1,
+   "opt_energy": -32.010245807122594,
+   "greedy_energy": -31.998255483346618,
+   "greedy_acc": 57.1875,
+   "opt_acc": 57.1875,
+   "opt_eq_greedy": false,
+   "overlap_greedy": 4,
+   "pool_0.0001": {
+    "n": 2,
+    "acc_min": 57.1875,
+    "acc_median": 58.28125,
+    "acc_max": 59.375,
+    "acc_sd": 1.5467960838455728
+   },
+   "pool_0.001": {
+    "n": 25,
+    "acc_min": 56.56250000000001,
+    "acc_median": 59.06249999999999,
+    "acc_max": 60.3125,
+    "acc_sd": 1.0754420118413321
+   }
+  },
+  {
+   "fold": 2,
+   "opt_energy": -31.9969243004055,
+   "greedy_energy": -31.989686393945505,
+   "greedy_acc": 63.4375,
+   "opt_acc": 62.18749999999999,
+   "opt_eq_greedy": false,
+   "overlap_greedy": 3,
+   "pool_0.0001": {
+    "n": 1,
+    "acc_min": 62.18749999999999,
+    "acc_median": 62.18749999999999,
+    "acc_max": 62.18749999999999,
+    "acc_sd": 0.0
+   },
+   "pool_0.001": {
+    "n": 45,
+    "acc_min": 60.62499999999999,
+    "acc_median": 62.18749999999999,
+    "acc_max": 64.375,
+    "acc_sd": 0.8945881938725554
+   }
+  },
+  {
+   "fold": 3,
+   "opt_energy": -32.023175116291696,
+   "greedy_energy": -32.01455111997461,
+   "greedy_acc": 63.125,
+   "opt_acc": 62.5,
+   "opt_eq_greedy": false,
+   "overlap_greedy": 2,
+   "pool_0.0001": {
+    "n": 1,
+    "acc_min": 62.5,
+    "acc_median": 62.5,
+    "acc_max": 62.5,
+    "acc_sd": 0.0
+   },
+   "pool_0.001": {
+    "n": 95,
+    "acc_min": 60.3125,
+    "acc_median": 63.125,
+    "acc_max": 65.9375,
+    "acc_sd": 1.217361546517061
+   }
+  },
+  {
+   "fold": 4,
+   "opt_energy": -32.0376391269602,
+   "greedy_energy": -32.01466788597902,
+   "greedy_acc": 63.63636363636363,
+   "opt_acc": 63.00940438871473,
+   "opt_eq_greedy": false,
+   "overlap_greedy": 5,
+   "pool_0.0001": {
+    "n": 1,
+    "acc_min": 63.00940438871473,
+    "acc_median": 63.00940438871473,
+    "acc_max": 63.00940438871473,
+    "acc_sd": 0.0
+   },
+   "pool_0.001": {
+    "n": 94,
+    "acc_min": 59.87460815047022,
+    "acc_median": 62.06896551724138,
+    "acc_max": 65.20376175548589,
+    "acc_sd": 1.0871305648494534
+   }
+  }
+ ]
+}

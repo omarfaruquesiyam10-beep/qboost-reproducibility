@@ -1,0 +1,31 @@
+Loaded qubo_out_v2: M=128, test n=282, k=8
+
+Calibrating the soft-penalty weight so median |selected| ~= k ...
+  mu=0.002   median |selected| = 8.0  [8, 8, 8]
+  mu=0.005   median |selected| = 8.0  [8, 8, 8]
+  mu=0.01    median |selected| = 8.0  [8, 8, 8]
+  mu=0.02    median |selected| = 8.0  [8, 8, 8]
+  mu=0.05    median |selected| = 8.0  [8, 8, 8]
+  mu=0.1     median |selected| = 8.0  [8, 8, 8]
+  -> using mu=0.002 (median cardinality 8.0 against target 8)
+
+Running 20 repeats per arm, identical seed sequence, 60.0s each ...
+
+==========================================================================
+SCIP, same solver and seeds, only the constraint formulation differs
+==========================================================================
+  hard  (sum w == k)         Jaccard 0.162 +/- 0.093   acc 72.27%   |selected| 8.0 (min 8, max 8)
+  soft  (penalty mu=0.002)   Jaccard 0.056 +/- 0.058   acc 72.34%   |selected| 8.0 (min 8, max 8)
+
+  hard minus soft Jaccard: +0.107
+
+  Paper's observational contrast for reference:
+    plain-QUBO (soft, D-Wave)  0.163      SCIP (hard, classical) 0.327
+    CQM        (hard, D-Wave)  0.400
+
+  READ: the hard formulation is more reproducible than the soft one with
+  the SOLVER HELD FIXED. This converts the paper's observational
+  attribution into a controlled one and is a strict strengthening of
+  Section IV-O. Report it as the primary constraint-type evidence.
+
+Saved to scip_hvs_v2_fold0.json

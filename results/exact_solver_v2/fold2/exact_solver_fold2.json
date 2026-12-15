@@ -1,0 +1,19 @@
+{
+  "solver": "scip",
+  "selected": [
+    0,
+    1,
+    2,
+    11,
+    36,
+    54,
+    68,
+    72
+  ],
+  "objective": -114.36208541048995,
+  "time_s": 300.00296981446445,
+  "optimal": false,
+  "mip_gap": 0.6655582163135246,
+  "status_code": "timelimit",
+  "accuracy": 80.85106382978722
+}

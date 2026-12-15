@@ -1,0 +1,15 @@
+\begin{table}[!t]
+\centering
+\caption{Solver-fixed control: SCIP hard-constraint minus quadratic-penalty mean pairwise Jaccard, identical seeds, $20{\times}60$\,s per arm.}
+\label{tab:pools}
+\begin{tabular}{lccc}
+\hline
+Pool & Hard $-$ soft $J$ & Folds$>0$ & $p$ corr. \\
+\hline
+Wine (same instance as D-Wave) & 0.199 & 5/5 & 0.009 \\
+Synthetic control & 0.275 (s.d. 0.130) & 5/5 & -- \\
+MITS, earlier inputs & 0.217 (s.d. 0.109) & 5/5 & -- \\
+MITS, current inputs & 0.084 & 5/5 & 0.105 \\
+\hline
+\end{tabular}
+\end{table}

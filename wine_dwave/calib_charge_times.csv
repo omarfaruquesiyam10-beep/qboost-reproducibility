@@ -1,0 +1,13 @@
+rep,formulation,billed_s,billed_field,wall_s,k_selected,energy,solver
+0,plain_qubo,2.9909,charge_time,5.87,8,-115.44082835690593,hybrid_binary_quadratic_model_version2p
+0,cqm,5.0,charge_time,9.76,8,-115.52989973051493,hybrid_constrained_quadratic_model_version1p
+1,plain_qubo,2.9904,charge_time,5.34,8,-115.43598560103283,hybrid_binary_quadratic_model_version2p
+1,cqm,5.0,charge_time,8.22,8,-115.53050618976182,hybrid_constrained_quadratic_model_version1p
+2,plain_qubo,2.9928,charge_time,5.87,8,-115.44113170905493,hybrid_binary_quadratic_model_version2p
+2,cqm,5.0,charge_time,8.08,8,-115.53035405754858,hybrid_constrained_quadratic_model_version1p
+3,plain_qubo,2.9946,charge_time,5.71,8,-115.43731413558884,hybrid_binary_quadratic_model_version2p
+3,cqm,5.0,charge_time,8.06,8,-115.5299165772383,hybrid_constrained_quadratic_model_version1p
+4,plain_qubo,2.9967,charge_time,5.81,8,-115.43887581674068,hybrid_binary_quadratic_model_version2p
+4,cqm,5.0,charge_time,8.09,8,-115.53050618976182,hybrid_constrained_quadratic_model_version1p
+5,plain_qubo,2.9978,charge_time,5.69,8,-115.43997030559896,hybrid_binary_quadratic_model_version2p
+5,cqm,5.0,charge_time,8.19,8,-115.53053599972178,hybrid_constrained_quadratic_model_version1p

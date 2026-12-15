@@ -1,0 +1,44 @@
+t18 JSONs found: ['/home/siyam/qboost_release/code/t18_dwave_mits.json', '/home/siyam/qboost_release/code/t18_main_mits.json', '/home/siyam/qboost_release/code/t18_wine.json']
+candidate data folders: ['/home/siyam/mits_qboost_20260724/qubo_decorr', '/home/siyam/mits_qboost_20260724/qubo_lam_test', '/home/siyam/mits_qboost_20260724/qubo_lam_test2', '/home/siyam/mits_qboost_20260724/qubo_lam_test3', '/home/siyam/mits_qboost_20260724/qubo_out', '/home/siyam/mits_qboost_20260724/qubo_out_seed2', '/home/siyam/mits_qboost_20260724/qubo_out_v2', '/home/siyam/mits_qboost_20260724/qubo_wine_t11', '/home/siyam/mits_qboost_20260724/raw_data_archive/qubo_lam_test', '/home/siyam/mits_qboost_20260724/raw_data_archive/qubo_lam_test2', '/home/siyam/mits_qboost_20260724/raw_data_archive/qubo_out', '/home/siyam/mits_qboost_20260724/raw_data_archive/qubo_out_seed2', '/home/siyam/qboost_release/mits_dwave_earlier_inputs/qubo_out', '/home/siyam/qboost_release/results/qubo_out_v2', '/home/siyam/qboost_release/results/qubo_wine_t11', '/home/siyam/qubo_out']
+
+=== dwave_mits: 5 fold records, 5 with opt_subset; data folder: /home/siyam/mits_qboost_20260724/qubo_out
+  {"fold": 0, "opt_energy": -115.578495, "greedy_energy": -115.569017, "greedy_acc": 61.347518, "greedy_under": 18.439716, "greedy_within1": 100.0, "opt_acc": 58.865248, "opt_under": 20.212766, "opt_within1": 100.0, "opt_eq_greedy": false, "overlap_greedy": 4, "energy_check": 0.0}
+  {"fold": 1, "opt_energy": -115.457032, "greedy_energy": -115.442439, "greedy_acc": 60.992908, "greedy_under": 17.730496, "greedy_within1": 100.0, "opt_acc": 62.411348, "opt_under": 18.794326, "opt_within1": 100.0, "opt_eq_greedy": false, "overlap_greedy": 3, "energy_check": 0.0}
+  {"fold": 2, "opt_energy": -115.337798, "greedy_energy": -115.329612, "greedy_acc": 60.638298, "greedy_under": 13.829787, "greedy_within1": 100.0, "opt_acc": 63.120567, "opt_under": 18.085106, "opt_within1": 100.0, "opt_eq_greedy": false, "overlap_greedy": 5, "energy_check": 0.0}
+  {"fold": 3, "opt_energy": -115.706024, "greedy_energy": -115.685871, "greedy_acc": 60.283688, "greedy_under": 18.794326, "greedy_within1": 100.0, "opt_acc": 60.283688, "opt_under": 22.340426, "opt_within1": 100.0, "opt_eq_greedy": false, "overlap_greedy": 2, "energy_check": 0.0}
+  {"fold": 4, "opt_energy": -115.577216, "greedy_energy": -115.553989, "greedy_acc": 62.989324, "greedy_under": 20.996441, "greedy_within1": 100.0, "opt_acc": 62.633452, "opt_under": 20.284698, "opt_within1": 100.0, "opt_eq_greedy": false, "overlap_greedy": 4, "energy_check": 0.0}
+  mean opt_acc over 5 folds: 61.46
+  mean opt_under over 5 folds: 19.94
+  mean opt_within1 over 5 folds: 100.00
+  mean greedy_acc over 5 folds: 61.25
+
+=== main_mits: 5 fold records, 5 with opt_subset; data folder: /home/siyam/mits_qboost_20260724/qubo_out_v2
+  {"fold": 0, "opt_energy": -114.63465, "greedy_energy": -114.629603, "greedy_acc": 74.113475, "greedy_under": 13.475177, "greedy_within1": 95.390071, "opt_acc": 71.985816, "opt_under": 14.893617, "opt_within1": 97.163121, "opt_eq_greedy": false, "overlap_greedy": 1, "energy_check": 0.0}
+  {"fold": 1, "opt_energy": -114.305138, "greedy_energy": -114.295599, "greedy_acc": 76.241135, "greedy_under": 11.702128, "greedy_within1": 96.453901, "opt_acc": 76.950355, "opt_under": 10.992908, "opt_within1": 97.87234, "opt_eq_greedy": false, "overlap_greedy": 4, "energy_check": 0.0}
+  {"fold": 2, "opt_energy": -114.441659, "greedy_energy": -114.441604, "greedy_acc": 76.950355, "greedy_under": 13.475177, "greedy_within1": 97.51773, "opt_acc": 79.432624, "opt_under": 13.120567, "opt_within1": 98.58156, "opt_eq_greedy": false, "overlap_greedy": 3, "energy_check": 0.0}
+  {"fold": 3, "opt_energy": -114.429459, "greedy_energy": -114.429459, "greedy_acc": 73.404255, "greedy_under": 14.893617, "greedy_within1": 99.29078, "opt_acc": 70.567376, "opt_under": 15.957447, "opt_within1": 97.87234, "opt_eq_greedy": false, "overlap_greedy": 5, "energy_check": 0.0}
+  {"fold": 4, "opt_energy": -114.54344, "greedy_energy": -114.537566, "greedy_acc": 76.868327, "greedy_under": 14.234875, "greedy_within1": 98.576512, "opt_acc": 79.715302, "opt_under": 12.455516, "opt_within1": 99.288256, "opt_eq_greedy": false, "overlap_greedy": 2, "energy_check": 0.0}
+  SELF-CHECK greedy vs Table 4: [np.float64(74.11), np.float64(76.24), np.float64(76.95), np.float64(73.4), np.float64(76.87)] [74.11, 76.24, 76.95, 73.4, 76.87] MATCH
+  mean opt_acc over 5 folds: 75.73
+  mean opt_under over 5 folds: 13.48
+  mean opt_within1 over 5 folds: 98.16
+  mean greedy_acc over 5 folds: 75.52
+
+=== wine: 5 fold records, 5 with opt_subset; data folder: /home/siyam/mits_qboost_20260724/qubo_wine_t11
+  {"fold": 0, "opt_energy": -32.058595, "greedy_energy": -32.049316, "greedy_acc": 49.6875, "greedy_under": 36.25, "greedy_within1": 99.375, "opt_acc": 49.375, "opt_under": 34.0625, "opt_within1": 99.6875, "opt_eq_greedy": false, "overlap_greedy": 4, "energy_check": 0.0}
+  {"fold": 1, "opt_energy": -32.010246, "greedy_energy": -31.998255, "greedy_acc": 50.3125, "greedy_under": 34.375, "greedy_within1": 99.6875, "opt_acc": 50.625, "opt_under": 36.25, "opt_within1": 99.6875, "opt_eq_greedy": false, "overlap_greedy": 4, "energy_check": 0.0}
+  {"fold": 2, "opt_energy": -31.996924, "greedy_energy": -31.989686, "greedy_acc": 48.75, "greedy_under": 33.125, "greedy_within1": 100.0, "opt_acc": 50.3125, "opt_under": 32.5, "opt_within1": 99.6875, "opt_eq_greedy": false, "overlap_greedy": 3, "energy_check": 0.0}
+  {"fold": 3, "opt_energy": -32.023175, "greedy_energy": -32.014551, "greedy_acc": 50.3125, "greedy_under": 31.875, "greedy_within1": 99.6875, "opt_acc": 50.625, "opt_under": 33.4375, "opt_within1": 99.6875, "opt_eq_greedy": false, "overlap_greedy": 2, "energy_check": 0.0}
+  {"fold": 4, "opt_energy": -32.037639, "greedy_energy": -32.014668, "greedy_acc": 50.15674, "greedy_under": 33.855799, "greedy_within1": 100.0, "opt_acc": 50.15674, "opt_under": 35.109718, "opt_within1": 100.0, "opt_eq_greedy": false, "overlap_greedy": 5, "energy_check": 0.0}
+  mean opt_acc over 5 folds: 50.22
+  mean opt_under over 5 folds: 34.27
+  mean opt_within1 over 5 folds: 99.75
+  mean greedy_acc over 5 folds: 49.84
+Restricted license - for non-production use only - expires 2027-11-29
+  [dwave_mits fold 0] status 2, capped False, 1e-4: {'n': 2, 'acc_min': 58.86524822695035, 'acc_median': 59.574468085106375, 'acc_max': 60.28368794326241, 'acc_sd': 1.0029883421085788}, 1e-3: {'n': 334, 'acc_min': 57.09219858156028, 'acc_median': 59.9290780141844, 'acc_max': 62.76595744680851, 'acc_sd': 1.0591128568483188}
+  [dwave_mits fold 1] status 2, capped True, 1e-4: {'n': 66, 'acc_min': 60.63829787234043, 'acc_median': 62.056737588652474, 'acc_max': 63.829787234042556, 'acc_sd': 0.7452533443427564}, 1e-3: {'n': 5000, 'acc_min': 59.21985815602837, 'acc_median': 62.056737588652474, 'acc_max': 65.60283687943263, 'acc_sd': 0.9316676178001678}
+  [dwave_mits fold 2] status 2, capped False, 1e-4: {'n': 6, 'acc_min': 62.056737588652474, 'acc_median': 63.12056737588653, 'acc_max': 64.8936170212766, 'acc_sd': 0.9178850429464407}, 1e-3: {'n': 28, 'acc_min': 60.63829787234043, 'acc_median': 62.94326241134752, 'acc_max': 64.8936170212766, 'acc_sd': 1.1233757275347875}
+  [dwave_mits fold 3] status 2, capped False, 1e-4: {'n': 1, 'acc_min': 60.28368794326241, 'acc_median': 60.28368794326241, 'acc_max': 60.28368794326241, 'acc_sd': 0.0}, 1e-3: {'n': 200, 'acc_min': 56.38297872340425, 'acc_median': 61.347517730496456, 'acc_max': 63.829787234042556, 'acc_sd': 1.1493135646399313}
+  [dwave_mits fold 4] status 2, capped False, 1e-4: {'n': 6, 'acc_min': 62.27758007117438, 'acc_median': 62.98932384341637, 'acc_max': 65.12455516014235, 'acc_sd': 1.0794128745980878}, 1e-3: {'n': 820, 'acc_min': 60.4982206405694, 'acc_median': 63.70106761565836, 'acc_max': 66.54804270462633, 'acc_sd': 1.0565536889651521}
+  [main_mits fold 0] status 2, capped True, 1e-4: {'n': 5000, 'acc_min': 66.66666666666666, 'acc_median': 73.04964539007092, 'acc_max': 78.72340425531915, 'acc_sd': 1.818498862838698}, 1e-3: {'n': 5000, 'acc_min': 66.66666666666666, 'acc_median': 73.04964539007092, 'acc_max': 78.72340425531915, 'acc_sd': 1.818498862838698}
+  [main_mits fold 1] status 2, capped False, 1e-4: {'n': 36, 'acc_min': 73.40425531914893, 'acc_median': 76.06382978723406, 'acc_max': 77.30496453900709, 'acc_sd': 1.0443256916406878}, 1e-3: {'n': 648, 'acc_min': 69.8581560283688, 'acc_median': 75.177304964539, 'acc_max': 79.43262411347519, 'acc_sd': 1.679268881435843}

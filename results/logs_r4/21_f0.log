@@ -1,0 +1,19 @@
+Solving exact k=8 cardinality-constrained BQP, M=128, time_limit=300.0s...
+Trying solvers in order: Gurobi -> SCIP -> OR-Tools CP-SAT
+
+Gurobi not available (gurobipy not installed or no license). Trying SCIP...
+
+Solver used: scip
+Selected 8 stumps: [1, 5, 14, 23, 30, 44, 62, 71]
+Objective value: -114.554650
+Provably optimal: False  (MIP gap: 76.57%)
+Solve time: 300.00s
+Test accuracy: 73.40%
+
+Direct comparison (fold 0, k=8):
+  Classical Greedy (heuristic):     61.35%
+  CQM (D-Wave hybrid, n=30 mean):   60.00%
+  Plain-QUBO (D-Wave hybrid, n=30): 60.13%
+  Exact solver (scip, best found): 73.40%
+
+Saved to exact_solver_v2/fold0/exact_solver_fold0.json

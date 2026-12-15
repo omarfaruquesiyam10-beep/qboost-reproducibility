@@ -1,0 +1,6 @@
+# MITS-derived data (no upstream license; rebuild locally)
+*mits_features*.csv
+*optimal_dataset*.csv
+__pycache__/
+mits_dwave_earlier_inputs/qubo_out/y_*.npy
+results/qubo_out_v2/y_*.npy

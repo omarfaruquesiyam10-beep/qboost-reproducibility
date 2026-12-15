@@ -1,0 +1,15 @@
+\begin{table*}[!t]
+\centering
+\caption{MITS paired comparisons over five folds. Corrected: Nadeau--Bengio standard error ($\times1.5$). TOST margin $\pm3$\,pp.}
+\label{tab:mits_tests}
+\begin{tabular}{lccccccc}
+\hline
+Comparison & Diff. & Folds$>0$ & $p$ naive & $p$ corr. & Holm & TOST & 90\% CI \\
+\hline
+Acc.: SA vs greedy & -0.771 & 1/5 & 0.136 & 0.282 & 0.846 & 0.011 & [-2.09, 0.55] \\
+Acc.: Tabu vs greedy & -0.243 & 3/5 & 0.502 & 0.649 & 0.846 & 0.003 & [-1.30, 0.81] \\
+Acc.: SCIP vs greedy & -0.832 & 2/5 & 0.176 & 0.335 & 0.846 & 0.023 & [-2.45, 0.79] \\
+$J$: SCIP hard vs soft & 0.084 & 5/5 & 0.035 & 0.105 & -- & -- & [-0.00, 0.17] \\
+\hline
+\end{tabular}
+\end{table*}

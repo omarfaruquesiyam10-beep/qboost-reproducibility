@@ -1,0 +1,12 @@
+{
+ "config": "F",
+ "sub_lo": 4,
+ "depths": [
+  null
+ ],
+ "M": 128,
+ "lam": 0.01,
+ "k_target": 8,
+ "seed": 42,
+ "train_oof_unpruned_acc": 0.6495119787045253
+}

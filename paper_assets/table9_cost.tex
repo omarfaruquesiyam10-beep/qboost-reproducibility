@@ -1,0 +1,20 @@
+\begin{table}[!t]
+\centering
+\caption{Single-sample latency (median of 200, one Cortex-X925 core) and serialized size, fold 0; accuracy is the five-fold mean. The Stacking reference is used for cost only.}
+\label{tab:cost}
+\begin{tabular}{lccccc}
+\hline
+Model & Latency ($\mu$s) & Speed-up & Size (KB) & Smaller & Acc. (\%) \\
+\hline
+Stacking architecture of [1] & 11976.5 & 1.0$\times$ & 79888.1 & 1.0$\times$ & -- \\
+Unpruned pool ($M{=}128$) & 3186.7 & 3.8$\times$ & 5678.5 & 14.1$\times$ & 67.50 \\
+Greedy-QUBO, $k{=}8$ & 203.0 & 59.0$\times$ & 343.2 & 232.7$\times$ & 75.52 \\
+Top-$k$, $k{=}32$ & 803.9 & 14.9$\times$ & 1366.4 & 58.5$\times$ & 79.63 \\
+Top-$k$, $k{=}16$ & 402.9 & 29.7$\times$ & 684.5 & 116.7$\times$ & 78.92 \\
+Top-$k$, $k{=}8$ & 204.5 & 58.6$\times$ & 343.1 & 232.8$\times$ & 77.86 \\
+Top-$k$, $k{=}4$ & 104.0 & 115.2$\times$ & 172.7 & 462.7$\times$ & 75.73 \\
+Top-$k$, $k{=}2$ & 54.2 & 220.8$\times$ & 85.9 & 930.0$\times$ & 70.12 \\
+Top-$k$, $k{=}1$ & 29.8 & 401.6$\times$ & 42.2 & 1891.5$\times$ & 67.35 \\
+\hline
+\end{tabular}
+\end{table}

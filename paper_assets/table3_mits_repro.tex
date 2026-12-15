@@ -1,0 +1,18 @@
+\begin{table}[!t]
+\centering
+\caption{MITS (current inputs): rule-set reproducibility (mean pairwise Jaccard) and mean QUBO energy without $\lambda$ (identical $Q$ per fold; lower is better).}
+\label{tab:mits_repro}
+\begin{tabular}{llccc}
+\hline
+Solver & Constraint & Mean $J$ & $J$ range & Energy \\
+\hline
+Greedy & -- & 1.000 & 1.000--1.000 & -114.4668 \\
+Simulated annealing & soft & 0.062 & 0.050--0.079 & -114.4582 \\
+Tabu & soft & 0.301 & 0.133--0.634 & -114.4697 \\
+Tabu & quad. penalty & 0.318 & 0.092--0.645 & -114.4699 \\
+SCIP ($30{\times}120$\,s) & hard & 0.143 & 0.061--0.237 & -114.4692 \\
+SCIP ($20{\times}60$\,s) & soft & 0.055 & 0.047--0.063 & -- \\
+SCIP ($20{\times}60$\,s) & hard & 0.139 & 0.056--0.226 & -- \\
+\hline
+\end{tabular}
+\end{table}

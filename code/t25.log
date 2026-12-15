@@ -1,0 +1,18 @@
+{"fold": 0, "n_test": 282, "M": 128, "greedy_acc": 74.1135, "greedy_E": -114.6296, "omp_acc": 53.9007, "omp_acc_weighted": 61.7021, "omp_E": -114.1069, "omp_overlap_greedy": 3, "lasso_acc": 73.4043, "lasso_acc_weighted": 32.2695, "lasso_E": -114.6138, "lasso_note": "top-8 of 15", "nnlasso_acc": 73.4043, "nnlasso_acc_weighted": 32.2695, "nnlasso_E": -114.6138, "nnlasso_note": "top-8 of 15", "lasso_overlap_greedy": 6, "unpruned_acc": 68.0851}
+{"fold": 1, "n_test": 282, "M": 128, "greedy_acc": 76.2411, "greedy_E": -114.2956, "omp_acc": 60.2837, "omp_acc_weighted": 52.8369, "omp_E": -113.9867, "omp_overlap_greedy": 4, "lasso_acc": 78.3688, "lasso_acc_weighted": 19.8582, "lasso_E": -114.1904, "lasso_note": "top-8 of 13", "nnlasso_acc": 78.3688, "nnlasso_acc_weighted": 19.8582, "nnlasso_E": -114.1904, "nnlasso_note": "top-8 of 13", "lasso_overlap_greedy": 3, "unpruned_acc": 69.8582}
+{"fold": 2, "n_test": 282, "M": 128, "greedy_acc": 76.9504, "greedy_E": -114.4416, "omp_acc": 59.5745, "omp_acc_weighted": 62.0567, "omp_E": -114.1578, "omp_overlap_greedy": 2, "lasso_acc": 73.7589, "lasso_acc_weighted": 37.5887, "lasso_E": -114.4284, "lasso_note": "exact", "nnlasso_acc": 73.7589, "nnlasso_acc_weighted": 37.5887, "nnlasso_E": -114.4284, "nnlasso_note": "exact", "lasso_overlap_greedy": 5, "unpruned_acc": 66.3121}
+{"fold": 3, "n_test": 282, "M": 128, "greedy_acc": 73.4043, "greedy_E": -114.4295, "omp_acc": 56.383, "omp_acc_weighted": 34.7518, "omp_E": -113.5361, "omp_overlap_greedy": 3, "lasso_acc": 64.8936, "lasso_acc_weighted": 37.234, "lasso_E": -113.9118, "lasso_note": "exact", "nnlasso_acc": 64.8936, "nnlasso_acc_weighted": 37.234, "nnlasso_E": -113.9118, "nnlasso_note": "exact", "lasso_overlap_greedy": 4, "unpruned_acc": 60.9929}
+{"fold": 4, "n_test": 281, "M": 128, "greedy_acc": 76.8683, "greedy_E": -114.5376, "omp_acc": 61.21, "omp_acc_weighted": 64.4128, "omp_E": -114.3008, "omp_overlap_greedy": 4, "lasso_acc": 79.7153, "lasso_acc_weighted": 17.7936, "lasso_E": -114.4496, "lasso_note": "exact", "nnlasso_acc": 79.7153, "nnlasso_acc_weighted": 17.7936, "nnlasso_E": -114.4496, "nnlasso_note": "exact", "lasso_overlap_greedy": 7, "unpruned_acc": 72.242}
+
+SELF-CHECK greedy acc per fold: [np.float64(74.11), np.float64(76.24), np.float64(76.95), np.float64(73.4), np.float64(76.87)] paper Table 4: [74.11, 76.24, 76.95, 73.4, 76.87] MATCH
+mean greedy_acc: 75.52
+mean omp_acc: 58.27
+mean omp_acc_weighted: 55.15
+mean lasso_acc: 74.03
+mean lasso_acc_weighted: 28.95
+mean nnlasso_acc: 74.03
+mean nnlasso_acc_weighted: 28.95
+mean unpruned_acc: 67.50
+
+RF-8: {"folds": 5, "acc_mean": 77.09360356040146, "acc_sd_over_folds": 2.5225815286583533, "acc_per_fold": [72.75, 77.88, 77.2, 78.98, 78.65], "latency_us_fold0": 205.1517367362976, "size_kb_fold0": 341.2333984375}
+wrote t25_baselines.json

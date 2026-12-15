@@ -1,0 +1,271 @@
+{
+ "per_fold": [
+  {
+   "fold": 0,
+   "majority_floor": 17.482517482517483,
+   "unpruned": 32.86713286713287,
+   "greedy_qubo_k8": 41.25874125874126,
+   "topk_8": 35.66433566433567,
+   "cart": 30.419580419580424,
+   "rf": 27.27272727272727,
+   "stacking": 43.35664335664335,
+   "greedy_near_acc": 41.25874125874126,
+   "greedy_near_under": 23.776223776223777,
+   "greedy_near_within1": 86.36363636363636,
+   "greedy_up_acc": 30.419580419580424,
+   "greedy_up_under": 16.083916083916083,
+   "greedy_up_within1": 80.06993006993007,
+   "topk_near_acc": 35.66433566433567,
+   "topk_near_under": 25.174825174825177,
+   "topk_near_within1": 88.11188811188812,
+   "topk_up_acc": 30.069930069930066,
+   "topk_up_under": 15.034965034965033,
+   "topk_up_within1": 76.92307692307693,
+   "unpruned_near_acc": 32.86713286713287,
+   "unpruned_near_under": 29.02097902097902,
+   "unpruned_near_within1": 87.06293706293707,
+   "unpruned_up_acc": 23.076923076923077,
+   "unpruned_up_under": 18.88111888111888,
+   "unpruned_up_within1": 74.82517482517483,
+   "stack_under": 27.972027972027973,
+   "stack_within1": 80.41958041958041
+  },
+  {
+   "fold": 1,
+   "majority_floor": 17.314487632508836,
+   "unpruned": 30.3886925795053,
+   "greedy_qubo_k8": 28.621908127208478,
+   "topk_8": 30.3886925795053,
+   "cart": 19.78798586572438,
+   "rf": 26.855123674911663,
+   "stacking": 43.81625441696113,
+   "greedy_near_acc": 28.621908127208478,
+   "greedy_near_under": 35.68904593639576,
+   "greedy_near_within1": 88.69257950530034,
+   "greedy_up_acc": 26.855123674911663,
+   "greedy_up_under": 20.141342756183743,
+   "greedy_up_within1": 88.33922261484098,
+   "topk_near_acc": 30.3886925795053,
+   "topk_near_under": 32.50883392226148,
+   "topk_near_within1": 89.75265017667844,
+   "topk_up_acc": 32.15547703180212,
+   "topk_up_under": 18.021201413427562,
+   "topk_up_within1": 87.98586572438163,
+   "unpruned_near_acc": 30.3886925795053,
+   "unpruned_near_under": 31.448763250883395,
+   "unpruned_near_within1": 90.45936395759718,
+   "unpruned_up_acc": 28.621908127208478,
+   "unpruned_up_under": 18.021201413427562,
+   "unpruned_up_within1": 85.15901060070671,
+   "stack_under": 31.802120141342755,
+   "stack_within1": 81.62544169611307
+  },
+  {
+   "fold": 2,
+   "majority_floor": 18.63799283154122,
+   "unpruned": 28.31541218637993,
+   "greedy_qubo_k8": 34.40860215053764,
+   "topk_8": 32.97491039426524,
+   "cart": 28.673835125448026,
+   "rf": 33.33333333333333,
+   "stacking": 49.10394265232975,
+   "greedy_near_acc": 34.40860215053764,
+   "greedy_near_under": 28.673835125448026,
+   "greedy_near_within1": 89.96415770609319,
+   "greedy_up_acc": 34.05017921146953,
+   "greedy_up_under": 13.978494623655912,
+   "greedy_up_within1": 84.58781362007169,
+   "topk_near_acc": 32.97491039426524,
+   "topk_near_under": 31.54121863799283,
+   "topk_near_within1": 88.17204301075269,
+   "topk_up_acc": 35.12544802867383,
+   "topk_up_under": 15.412186379928317,
+   "topk_up_within1": 84.94623655913979,
+   "unpruned_near_acc": 28.31541218637993,
+   "unpruned_near_under": 31.54121863799283,
+   "unpruned_near_within1": 89.24731182795699,
+   "unpruned_up_acc": 28.31541218637993,
+   "unpruned_up_under": 15.412186379928317,
+   "unpruned_up_within1": 80.28673835125448,
+   "stack_under": 23.297491039426525,
+   "stack_within1": 87.81362007168458
+  },
+  {
+   "fold": 3,
+   "majority_floor": 17.02127659574468,
+   "unpruned": 26.595744680851062,
+   "greedy_qubo_k8": 34.751773049645394,
+   "topk_8": 35.1063829787234,
+   "cart": 30.49645390070922,
+   "rf": 30.141843971631204,
+   "stacking": 45.39007092198582,
+   "greedy_near_acc": 34.751773049645394,
+   "greedy_near_under": 35.46099290780142,
+   "greedy_near_within1": 85.81560283687944,
+   "greedy_up_acc": 39.361702127659576,
+   "greedy_up_under": 15.24822695035461,
+   "greedy_up_within1": 84.04255319148936,
+   "topk_near_acc": 35.1063829787234,
+   "topk_near_under": 37.234042553191486,
+   "topk_near_within1": 84.75177304964538,
+   "topk_up_acc": 34.39716312056738,
+   "topk_up_under": 18.439716312056735,
+   "topk_up_within1": 76.95035460992908,
+   "unpruned_near_acc": 26.595744680851062,
+   "unpruned_near_under": 41.48936170212766,
+   "unpruned_near_within1": 85.46099290780141,
+   "unpruned_up_acc": 32.62411347517731,
+   "unpruned_up_under": 23.04964539007092,
+   "unpruned_up_within1": 75.177304964539,
+   "stack_under": 26.595744680851062,
+   "stack_within1": 78.36879432624113
+  },
+  {
+   "fold": 4,
+   "majority_floor": 17.20430107526882,
+   "unpruned": 32.97491039426524,
+   "greedy_qubo_k8": 36.200716845878134,
+   "topk_8": 38.35125448028674,
+   "cart": 30.46594982078853,
+   "rf": 32.25806451612903,
+   "stacking": 45.878136200716845,
+   "greedy_near_acc": 36.200716845878134,
+   "greedy_near_under": 37.992831541218635,
+   "greedy_near_within1": 87.09677419354838,
+   "greedy_up_acc": 34.05017921146953,
+   "greedy_up_under": 20.78853046594982,
+   "greedy_up_within1": 88.5304659498208,
+   "topk_near_acc": 38.35125448028674,
+   "topk_near_under": 34.40860215053764,
+   "topk_near_within1": 90.32258064516128,
+   "topk_up_acc": 37.992831541218635,
+   "topk_up_under": 15.412186379928317,
+   "topk_up_within1": 90.68100358422939,
+   "unpruned_near_acc": 32.97491039426524,
+   "unpruned_near_under": 37.27598566308244,
+   "unpruned_near_within1": 89.6057347670251,
+   "unpruned_up_acc": 33.33333333333333,
+   "unpruned_up_under": 16.845878136200717,
+   "unpruned_up_within1": 87.81362007168458,
+   "stack_under": 32.97491039426524,
+   "stack_within1": 78.13620071684588
+  }
+ ],
+ "summary": {
+  "majority_floor": [
+   17.53,
+   0.64
+  ],
+  "unpruned": [
+   30.23,
+   2.8
+  ],
+  "greedy_qubo_k8": [
+   35.05,
+   4.52
+  ],
+  "topk_8": [
+   34.5,
+   2.99
+  ],
+  "cart": [
+   27.97,
+   4.64
+  ],
+  "rf": [
+   29.97,
+   2.9
+  ],
+  "stacking": [
+   45.51,
+   2.27
+  ],
+  "greedy_near_acc": [
+   35.05,
+   4.52
+  ],
+  "greedy_near_under": [
+   32.32,
+   5.91
+  ],
+  "greedy_near_within1": [
+   87.59,
+   1.71
+  ],
+  "greedy_up_acc": [
+   32.95,
+   4.67
+  ],
+  "greedy_up_under": [
+   17.25,
+   3.04
+  ],
+  "greedy_up_within1": [
+   85.11,
+   3.5
+  ],
+  "topk_near_acc": [
+   34.5,
+   2.99
+  ],
+  "topk_near_under": [
+   32.17,
+   4.47
+  ],
+  "topk_near_within1": [
+   88.22,
+   2.17
+  ],
+  "topk_up_acc": [
+   33.95,
+   3.01
+  ],
+  "topk_up_under": [
+   16.46,
+   1.63
+  ],
+  "topk_up_within1": [
+   83.5,
+   6.32
+  ],
+  "unpruned_near_acc": [
+   30.23,
+   2.8
+  ],
+  "unpruned_near_under": [
+   34.16,
+   5.1
+  ],
+  "unpruned_near_within1": [
+   88.37,
+   2.05
+  ],
+  "unpruned_up_acc": [
+   29.19,
+   4.11
+  ],
+  "unpruned_up_under": [
+   18.44,
+   2.89
+  ],
+  "unpruned_up_within1": [
+   80.65,
+   5.82
+  ],
+  "stack_under": [
+   28.53,
+   3.93
+  ],
+  "stack_within1": [
+   81.27,
+   3.93
+  ]
+ },
+ "stacking_members": [
+  "rf",
+  "lr",
+  "gb",
+  "et",
+  "xgb"
+ ]
+}

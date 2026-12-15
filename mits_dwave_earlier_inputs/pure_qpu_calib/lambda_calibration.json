@@ -1,0 +1,65 @@
+{
+  "1.0": {
+    "median_sparsity": 24.0,
+    "sparsity_min": 19,
+    "sparsity_max": 28,
+    "n_feasible": 0,
+    "n_total": 500,
+    "feasible_pct": 0.0,
+    "best_acc": null
+  },
+  "5.0": {
+    "median_sparsity": 12.0,
+    "sparsity_min": 7,
+    "sparsity_max": 18,
+    "n_feasible": 12,
+    "n_total": 500,
+    "feasible_pct": 2.4,
+    "best_acc": 60.28368794326241
+  },
+  "10.0": {
+    "median_sparsity": 31.0,
+    "sparsity_min": 26,
+    "sparsity_max": 38,
+    "n_feasible": 0,
+    "n_total": 500,
+    "feasible_pct": 0.0,
+    "best_acc": null
+  },
+  "15.0": {
+    "median_sparsity": 21.0,
+    "sparsity_min": 14,
+    "sparsity_max": 26,
+    "n_feasible": 0,
+    "n_total": 500,
+    "feasible_pct": 0.0,
+    "best_acc": null
+  },
+  "20.0": {
+    "median_sparsity": 17.0,
+    "sparsity_min": 12,
+    "sparsity_max": 23,
+    "n_feasible": 0,
+    "n_total": 500,
+    "feasible_pct": 0.0,
+    "best_acc": null
+  },
+  "25.0": {
+    "median_sparsity": 7.0,
+    "sparsity_min": 2,
+    "sparsity_max": 18,
+    "n_feasible": 56,
+    "n_total": 500,
+    "feasible_pct": 11.200000000000001,
+    "best_acc": 59.57446808510638
+  },
+  "30.0": {
+    "median_sparsity": 11.0,
+    "sparsity_min": 2,
+    "sparsity_max": 16,
+    "n_feasible": 30,
+    "n_total": 500,
+    "feasible_pct": 6.0,
+    "best_acc": 59.21985815602837
+  }
+}

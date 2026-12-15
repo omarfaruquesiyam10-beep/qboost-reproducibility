@@ -1,0 +1,9 @@
+nohup: ignoring input
+Restricted license - for non-production use only - expires 2027-11-29
+{"fold": 0, "status": 2, "optimal": true, "time_s": 0.5, "opt_energy": -114.63464951197876, "bound": -114.63464951197876, "greedy_energy": -114.62960292812778, "greedy_gap": 0.005046583850983666, "n_within_1e4": 5000, "n_within_1e3": 5000, "pool_capped": true, "jaccard_within_1e3": 0.3538351509484936, "opt_subset": [14, 30, 35, 39, 43, 58, 71, 99]}
+{"fold": 1, "status": 2, "optimal": true, "time_s": 0.1, "opt_energy": -114.30513808784393, "bound": -114.30513808784393, "greedy_energy": -114.2955994897959, "greedy_gap": 0.009538598048024483, "n_within_1e4": 36, "n_within_1e3": 648, "pool_capped": false, "jaccard_within_1e3": 0.4680426105464744, "opt_subset": [8, 60, 72, 99, 116, 119, 121, 126]}
+{"fold": 2, "status": 2, "optimal": true, "time_s": 321.4, "opt_energy": -114.44165927240456, "bound": -114.44165927240456, "greedy_energy": -114.4416038154392, "greedy_gap": 5.5456965370126454e-05, "n_within_1e4": 5000, "n_within_1e3": 5000, "pool_capped": true, "jaccard_within_1e3": 0.2808877619395563, "opt_subset": [7, 13, 14, 21, 32, 33, 39, 46]}
+{"fold": 3, "status": 2, "optimal": true, "time_s": 0.5, "opt_energy": -114.4294587400178, "bound": -114.4294587400178, "greedy_energy": -114.42945874001775, "greedy_gap": 4.263256414560601e-14, "n_within_1e4": 5000, "n_within_1e3": 5000, "pool_capped": true, "jaccard_within_1e3": 0.3058994478846929, "opt_subset": [2, 9, 17, 34, 37, 39, 118, 125]}
+{"fold": 4, "status": 2, "optimal": true, "time_s": 0.4, "opt_energy": -114.54343971631188, "bound": -114.54343971631188, "greedy_energy": -114.53756648936167, "greedy_gap": 0.005873226950214416, "n_within_1e4": 5000, "n_within_1e3": 5000, "pool_capped": true, "jaccard_within_1e3": 0.20475435186582214, "opt_subset": [6, 12, 15, 21, 22, 23, 26, 27]}
+
+mean greedy energy: -114.46676629254846 (paper Table 8: -114.4668)

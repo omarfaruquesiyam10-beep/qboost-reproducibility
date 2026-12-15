@@ -1,0 +1,20 @@
+\begin{table}[!t]
+\centering
+\caption{Earlier nine-feature MITS input set used for the D-Wave runs on MITS.}
+\label{tab:s1}
+\begin{tabular}{ll}
+\hline
+Feature & Definition \\
+\hline
+p\_data & mean($p_{\mathrm{dep}},p_{\mathrm{gate}},p_{\mathrm{res}}$) \\
+p\_meas & $p_{\mathrm{read}}$ \\
+rounds & $r$ \\
+rounds\_normalized & $\ln(r+1)$ \\
+p\_eff & $(p_{\mathrm{data}}+p_{\mathrm{meas}})/2$ \\
+threshold\_dist & $|p_{\mathrm{eff}}-0.01|$ \\
+p\_int & $p_{\mathrm{data}}\ln(r+1)$ \\
+p\_ratio & $p_{\mathrm{meas}}/p_{\mathrm{data}}$ \\
+sub\_threshold & $\mathbf{1}[p_{\mathrm{eff}}<0.01]$ \\
+\hline
+\end{tabular}
+\end{table}

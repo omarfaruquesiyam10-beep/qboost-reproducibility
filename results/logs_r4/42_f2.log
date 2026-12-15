@@ -1,0 +1,30 @@
+Loaded qubo_out_v2: M=128, test n=282, k=8
+
+Calibrating the soft-penalty weight so median |selected| ~= k ...
+  mu=0.002   median |selected| = 8.0  [8, 8, 8]
+  mu=0.005   median |selected| = 8.0  [8, 8, 8]
+  mu=0.01    median |selected| = 8.0  [8, 8, 8]
+  mu=0.02    median |selected| = 8.0  [8, 8, 8]
+  mu=0.05    median |selected| = 8.0  [8, 8, 8]
+  mu=0.1     median |selected| = 8.0  [8, 8, 8]
+  -> using mu=0.002 (median cardinality 8.0 against target 8)
+
+Running 20 repeats per arm, identical seed sequence, 60.0s each ...
+
+==========================================================================
+SCIP, same solver and seeds, only the constraint formulation differs
+==========================================================================
+  hard  (sum w == k)         Jaccard 0.100 +/- 0.074   acc 77.82%   |selected| 8.0 (min 8, max 8)
+  soft  (penalty mu=0.002)   Jaccard 0.050 +/- 0.056   acc 76.60%   |selected| 8.0 (min 8, max 8)
+
+  hard minus soft Jaccard: +0.050
+
+  Paper's observational contrast for reference:
+    plain-QUBO (soft, D-Wave)  0.163      SCIP (hard, classical) 0.327
+    CQM        (hard, D-Wave)  0.400
+
+  READ: no material difference with the solver held fixed. Constraint
+  type alone does not explain the gap; the earlier attribution was
+  confounded with solver identity and must be rescoped.
+
+Saved to scip_hvs_v2_fold2.json

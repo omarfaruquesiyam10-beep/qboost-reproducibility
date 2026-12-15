@@ -1,0 +1,17 @@
+module dir: /home/siyam/qboost_release/code | csv: /home/siyam/qboost_release/code/mits_features_v2.csv | n = 1409 | groups = 90
+
+SELF-CHECK repeated-CV greedy-QUBO k=8 mean 75.41 (Table 3: 75.41) OK
+SELF-CHECK RF8 rep 42 per fold [72.75, 77.88, 77.2, 78.98, 78.65] (t25: [72.75, 77.88, 77.2, 78.98, 78.65]) OK
+
+5x5 repeated CV (25 folds): RF8 {'acc': 78.01, 'mae': 0.49, 'within1': 97.95, 'under': 12.02} s.d. 2.14
+RF8 - greedy-QUBO: {'diff': 2.596, 't': 1.74, 'p': 0.0947, 'tost_p': 0.3944, 'ci90': [0.04, 5.15], 'pos': 20, 'n': 25}
+
+SELF-CHECK grouped greedy-QUBO k=8 35.05 (Table S3: 35.05) OK
+grouped rf8: {'acc': 36.63, 'mae': 1.58, 'within1': 88.13, 'under': 31.95} s.d. 2.83 per fold [40.14, 34.46, 35.7, 33.77, 39.06]
+  rf8 - greedy-QUBO: {'diff': 1.578, 't': 0.81, 'p': 0.4634, 'tost_p': 0.2528, 'ci90': [-2.57, 5.73], 'pos': 3, 'n': 5}
+grouped lr: {'acc': 44.28, 'mae': 1.87, 'within1': 78.03, 'under': 31.24} s.d. 4.62 per fold [44.06, 50.53, 46.59, 41.84, 38.35]
+  lr - greedy-QUBO: {'diff': 9.227, 't': 1.69, 'p': 0.1667, 'tost_p': 0.8409, 'ci90': [-2.43, 20.88], 'pos': 5, 'n': 5}
+stacking per fold (r3b): [43.36, 43.82, 49.1, 45.39, 45.88] | greedy per fold: [41.26, 28.62, 34.41, 34.75, 36.2]
+
+ALL SELF-CHECKS PASSED
+wrote /home/siyam/qboost_release/code/t31_rf8_lr.json
