@@ -1,7 +1,7 @@
 import json, re, csv, dimod
 from dwave.cloud.api.resources import Problems
 p = Problems.from_config()
-J = [json.loads(l) for l in open('/home/siyam/qboost_release/wine_dwave/wine_pilot_runs.jsonl')]
+J = [json.loads(l) for l in open(__import__('os').path.join(__import__('os').path.dirname(__import__('os').path.dirname(__import__('os').path.abspath(__file__))), 'wine_pilot_runs.jsonl'))]
 idx = lambda v: int(re.sub(r'\D', '', str(v)))
 ok = bad = 0
 for r in csv.DictReader(open('wine_problem_ids.tsv'), delimiter='\t'):

@@ -55,6 +55,8 @@ UCI Wine Quality (Red) is not redistributed here; download it from the UCI Machi
 | Table 9 (30 submissions x 2 forms x 5 folds) | `mits_dwave_earlier_inputs/17_full_stability_all_folds.py` | `results/dwave_mits/full_stability_all_folds/all_folds_results.json` |
 | Sec. V-C cross-seed | `mits_dwave_earlier_inputs/14_cross_seed_robustness.py` | `results/dwave_mits/cross_seed/cross_seed_results.json` |
 | Sec. VI n=4 subsample | `code/revision/n4_subsample.py` | printed output |
+| Fig. 5 (energy gap vs Jaccard, Spearman) | `code/revision/fig5_mechanism.py` | `fig5.pdf`, `results/fig5_points.csv` |
+| Wine drop-one check (Sec. VI) | `code/revision/wine_drop1.py` | printed output |
 | Tables 10-11 Wine | `wine_dwave/` | `wine_dwave/wine_pilot_runs.jsonl` |
 | Raw Wine Leap answers (40) | `wine_dwave/leap_raw/fetch_verify.py` | `wine_dwave/leap_raw/*.json`, `wine_problem_ids.tsv` |
 
