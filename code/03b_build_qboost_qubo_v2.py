@@ -77,7 +77,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--in", dest="infile", default="mits_features_v2.csv")
     ap.add_argument("--out_dir", default="qubo_out_v2")
-    ap.add_argument("--config", default="A", choices=list(CONFIGS))
+    ap.add_argument("--config", default="F", choices=list(CONFIGS))  # F: selected on training folds (r2b), used in the paper
     ap.add_argument("--M", type=int, default=128)
     ap.add_argument("--fold", type=int, default=0)
     ap.add_argument("--lam", type=float, default=0.01)

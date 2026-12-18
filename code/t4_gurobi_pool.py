@@ -4,7 +4,8 @@ import json, sys, time
 import numpy as np, gurobipy as gp
 from gurobipy import GRB
 
-QD = "/home/siyam/qboost_release/results/qubo_out_v2"
+import os
+QD = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "results", "qubo_out_v2")
 K, TL, POOL_GAP, POOL_MAX = 8, 1800, 1e-3, 5000
 energy = lambda C, b, S: float(C[np.ix_(S, S)].sum() - 2 * b[S].sum())
 

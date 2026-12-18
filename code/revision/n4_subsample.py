@@ -1,5 +1,6 @@
-import json, itertools, numpy as np
-d = json.load(open('/home/siyam/mits_qboost_20260724/full_stability_all_folds/all_folds_results.json'))
+import json, itertools, os, numpy as np
+_ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+d = json.load(open(os.path.join(_ROOT, 'results/dwave_mits/full_stability_all_folds/all_folds_results.json')))
 def mpj(S):
     S = [set(s) for s in S]
     return np.mean([len(a & b) / len(a | b) for a, b in itertools.combinations(S, 2)])
